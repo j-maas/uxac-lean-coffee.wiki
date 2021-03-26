@@ -8,13 +8,15 @@ This document serves as a central place to collect ideas and rough plans for the
 - Notifications (for when the window is in the background)
 
 ## Nice but not important
-- Translations
 - Tiebreaker (on topic votes and continuation votes)
+- Description area (allows for links to conference and collaborative notes)
 - Sticky hint for new topics
 - Clock icon that vibrates for alarm
+- Translations
 - Topic export and import
 
 ## Rough ideas
+- Automate the moderation (so that no human moderator is necessary)
 - Speaker list: visualize how much each participant has spoken (to encourage diverse discussion)
 - Control who is unmuted
 - Limit votes per person
