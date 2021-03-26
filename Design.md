@@ -2,6 +2,8 @@ This document serves as a central place to collect ideas and rough plans for the
 
 ## Important
 - Speaker list
+  - Allow questions to cut the line
+  - Prevent back-and-forth discussion between few people, promote participation from everyone
 - Prevent forgetting to start timer
 - Notifications (for when the window is in the background)
 
