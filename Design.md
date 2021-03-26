@@ -1,4 +1,3 @@
-# Design
 This document serves as a central place to collect ideas and rough plans for the app's design.
 
 ## Important
