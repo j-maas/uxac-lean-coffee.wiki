@@ -15,6 +15,7 @@ This document serves as a central place to collect ideas and rough plans for the
 - Topic export and import
 
 ## Rough ideas
+- Speaker list: visualize how much each participant has spoken (to encourage diverse discussion)
 - Control who is unmuted
 - Limit votes per person
   - Prevent that they use multiple tabs to cheat
