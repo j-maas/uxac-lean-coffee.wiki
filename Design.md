@@ -3,7 +3,9 @@ This document serves as a central place to collect ideas and rough plans for the
 ## Important
 - Speaker list
   - Allow questions to cut the line
+    - Questions need to be directed at a speaker
   - Prevent back-and-forth discussion between few people, promote participation from everyone
+  - Freeze speaker list when only 1 minute is left on timer
 - Prevent forgetting to start timer
 - Notifications (for when the window is in the background)
 
@@ -18,6 +20,7 @@ This document serves as a central place to collect ideas and rough plans for the
 ## Rough ideas
 - Automate the moderation (so that no human moderator is necessary)
 - Speaker list: visualize how much each participant has spoken (to encourage diverse discussion)
+- Speaker list: Prefer short contributions (have each participant guess the time their contribution takes)
 - Control who is unmuted
 - Limit votes per person
   - Prevent that they use multiple tabs to cheat
