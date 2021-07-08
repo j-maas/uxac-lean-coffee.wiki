@@ -10,6 +10,7 @@ This document serves as a central place to collect ideas and rough plans for the
 - Notifications (for when the window is in the background)
 
 ## Nice but not important
+- Only one vote for next topic, after continuation vote, pick next topic
 - Tiebreaker (on topic votes and continuation votes)
 - Description area (allows for links to conference and collaborative notes)
 - Sticky hint for new topics
